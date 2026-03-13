@@ -398,6 +398,12 @@
                                     url: '/pages/user-order/user-order?status=3',
                                 },
                                 {
+                                    name: this.$t('user.user.d7p8j9'),
+                                    status: 4,
+                                    count: 0,
+                                    url: '/pages/user-order/user-order?status=4',
+                                },
+                                {
                                     name: this.$t('user.user.aa1ri3'),
                                     status: 101,
                                     count: 0,
