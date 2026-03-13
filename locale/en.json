@@ -932,9 +932,11 @@
 			"3q4p8k": "Collection",
 			"57xw84": "Tracks",
 			"k78280": "Points",
-			"9u8e61": "Pay",
-			"66714e": "Shipping",
-			"aa1ri3": "Sales",
+		"9u8e61": "Pay",
+		"66714e": "Shipping",
+		"q820hx": "Receive",
+		"1a2b3c": "Review",
+		"aa1ri3": "Sales",
 			"67p34x": "balance"
 		}
 	},
